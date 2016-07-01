@@ -3,10 +3,12 @@ The diversity and complexity of farming provides a challenge for those attemptin
 ## Scope
 This project will comprise of building a whole farm model and a user interface for it. The modelling approach taken will be a computer simulation. The initial model will be built to reflect a UK dairy farm, but will be modular, so that it can be adapted to a wide range of farming systems and built upon.
 ## Aims and Objectives
-The aim of this project is to create a farm model which is firstly capable of identifying the climate related risks and opportunities to individual UK dairy farms, and secondly modular and adaptable so as to be easily expanded to other farming systems and end uses. The key objectives are to create a dairy farm simulation, to test this simulation, and to create an interface for the simulation.
+The aim of this project is to create a farm model which is firstly capable of identifying the climate related risks and opportunities to individual UK dairy farms, and secondly modular and adaptable so as to be easily expanded to other farming systems and end uses. The key objectives are to create a dairy farm simulation, to test this simulation, and to create an interface for the simulation
 ## Deliverables
 The initial deliverables of this project are a dairy farm simulation, an interface allowing users to adjust the farm parameters to reflect individual farms, and a report on the testing of the model, which will form part of the final report.
 ## Added Value
 Various farm models have been used to shape policy, advise farmers, and prepare for the future in the European Union and around the world. This model will focus particularly on the crucial issue of the impact of climate at the farm level. The stochastic simulation approach taken differs from the majority of models, and is particularly useful for dealing with the risk and variability which is a crucial part of the impact of climate at farm level. This model will also stand out from similar models in having an interface through web browsers making it easy to adapt the model as a web application. Importantly the model source code will be made openly available, removing the barrier to farther use and development seen with many other models.
 ## Implementation
-The model interface will be designed to work through a web browser using CSS and HTML. Implementation of the model, and the back end of the interface, is will be primarily in python.
+The model interface will be designed to work through a web browser using CSS and HTML. Implementation of the model, and the back end of the interface, is will be primarily in python..
+## Contribution
+If you would like to this project in any way contact Ben Latham at malachite_design@outlook.com. 
