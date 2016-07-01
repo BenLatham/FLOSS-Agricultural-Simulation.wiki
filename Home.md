@@ -9,6 +9,6 @@ The initial deliverables of this project are a dairy farm simulation, an interfa
 ## Added Value
 Various farm models have been used to shape policy, advise farmers, and prepare for the future in the European Union and around the world. This model will focus particularly on the crucial issue of the impact of climate at the farm level. The stochastic simulation approach taken differs from the majority of models, and is particularly useful for dealing with the risk and variability which is a crucial part of the impact of climate at farm level. This model will also stand out from similar models in having an interface through web browsers making it easy to adapt the model as a web application. Importantly the model source code will be made openly available, removing the barrier to farther use and development seen with many other models.
 ## Implementation
-The model interface will be designed to work through a web browser using CSS and HTML. Implementation of the model, and the back end of the interface, is will be primarily in python..
+The model interface will be designed to work through a web browser using CSS and HTML. Implementation of the model and the back end of the interface will be primarily in python.
 ## Contribution
 If you would like to this project in any way contact Ben Latham at malachite_design@outlook.com. 
