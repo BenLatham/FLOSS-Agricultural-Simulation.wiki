@@ -1,4 +1,4 @@
-#Welcome to the Agricultural-Simulation wiki!
+# Welcome to the Agricultural-Simulation wiki!
 The diversity and complexity of farming provides a challenge for those attempting to provide climate change mitigation and adaptation advice for the agriculture industry. In this project the aim is to create a whole farm computer model, taking into account both biological and economic factors, in order to aid the process of understanding the complex impacts of climate change on UK farms. The concept of this model came from consideration of the steps necessary to create an intelligent system to aid delivery of specific and relevant climate adaptation advice to farmers. The model could form a component of such a system; however it also stands alone as a tool for those providing advice in this area.
 ## Scope
 This project will comprise of building a whole farm model and a user interface for it. The modelling approach taken will be a computer simulation. The initial model will be built to reflect a UK dairy farm, but will be modular, so that it can be adapted to a wide range of farming systems and built upon.
