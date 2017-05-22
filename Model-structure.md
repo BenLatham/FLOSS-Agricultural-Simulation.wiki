@@ -1,4 +1,4 @@
-#structure
+# structure
 1. Run server 
 2. Navigate to start page: 
 1. offers user choice to select or create a scenario 
