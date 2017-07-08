@@ -14,3 +14,5 @@
   * field types, a dictionary of functions describing the types of field avaliable
   * fields, consisting of a name, a field type, and an optional description
 * this separates the definition of the data from the technical details of the file format
+## linking with django models:
+* the fields class could work with django models by creating a dynamic model https://code.djangoproject.com/wiki/DynamicModels
