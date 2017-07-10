@@ -16,3 +16,5 @@
 * this separates the definition of the data from the technical details of the file format
 ## linking with django models:
 * the fields class could work with django models by creating a dynamic model https://code.djangoproject.com/wiki/DynamicModels
+## using django form fields for validation
+* Django form fields could be be used in place of the current types for validation
