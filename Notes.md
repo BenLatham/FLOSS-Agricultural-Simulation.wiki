@@ -18,3 +18,5 @@
 * the fields class could work with django models by creating a dynamic model https://code.djangoproject.com/wiki/DynamicModels
 ## using django form fields for validation
 * Django form fields could be be used in place of the current types for validation
+# Data ownership
+* each run of the simulation should have it's own data, and an owner
